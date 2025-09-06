@@ -12,3 +12,8 @@ Ejecutar:
 - `mvn spring-boot:run` (necesitas Maven y Java 17+)
 
 Nota: revisá las entidades y campos para ajustarlos exactamente a tu modelo Python original.
+
+
+Testing:
+get ordenes
+curl -X GET "http://localhost:8080/api/ordenes"
